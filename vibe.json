@@ -6,13 +6,13 @@
     "android",
     "ios_pwa"
   ],
-  "version": "1.0.1",
-  "versionCode": 2,
+  "version": "1.0.2",
+  "versionCode": 3,
   "category": "family",
   "price": "Free",
-  "description": "Drag glowing embers together to build fire turrets and guard your campfire through monster-filled nights under shifting moons. Survive 90-second nights, merge embers into a supernova, and pick dawn gifts to last longer. Full standalone nati",
+  "description": "TD4 tower defense: deploy and upgrade four turret types across 23 canyon maps in five rising difficulty tiers, surviving escalating waves and boss walkers to guard the glowing power core. Full standalone native Android & iOS PWA app.",
   "distribution": "private_release_gated",
-  "releaseTag": "v1.0.1",
+  "releaseTag": "v1.0.2",
   "binaryName": "td4.apk",
   "pricing": "Free",
   "networkAllow": [],
@@ -23,9 +23,8 @@
     "screenshots/4.png",
     "screenshots/5.png"
   ],
-  "kidSafe": false,
-  "audience": "general",
-  "notKidSafe": true,
+  "kidSafe": true,
+  "audience": "kid_safe",
   "capabilities": {
     "storage": true
   },
